@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.51%",
     "time": 2930,
-    "timeDay": 3007,
-    "timeWeek": 4281,
-    "timeMonth": 3845,
-    "timeYear": 3037,
+    "timeDay": 3549,
+    "timeWeek": 4424,
+    "timeMonth": 3827,
+    "timeYear": 3039,
     "dailyMinutesDown": {
       "2026-06-23": 44,
       "2026-06-24": 34,
@@ -75,7 +75,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/genlex.app.ico",
     "slug": "gen-lex",
     "status": "down",
-    "uptime": "43.18%",
+    "uptime": "43.15%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -86,7 +86,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-14": 819,
+      "2026-12-15": 1157,
+      "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
@@ -449,8 +450,7 @@
       "2025-12-19": 1440,
       "2025-12-18": 1440,
       "2025-12-17": 1440,
-      "2025-12-16": 1440,
-      "2025-12-15": 1440
+      "2025-12-16": 1440
     }
   },
   {
@@ -465,10 +465,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "74.42%",
     "time": 411,
-    "timeDay": 302,
-    "timeWeek": 883,
-    "timeMonth": 587,
-    "timeYear": 443,
+    "timeDay": 434,
+    "timeWeek": 863,
+    "timeMonth": 579,
+    "timeYear": 444,
     "dailyMinutesDown": {
       "2025-12-19": 28,
       "2026-08-23": 426,
@@ -580,7 +580,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "spookfish-server",
     "status": "down",
-    "uptime": "15.63%",
+    "uptime": "15.62%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -591,7 +591,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-14": 820,
+      "2026-12-15": 1157,
+      "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
@@ -954,8 +955,7 @@
       "2025-12-19": 1440,
       "2025-12-18": 1440,
       "2025-12-17": 1440,
-      "2025-12-16": 1440,
-      "2025-12-15": 1440
+      "2025-12-16": 1440
     }
   }
 ]
