@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.51%",
-    "time": 2937,
-    "timeDay": 9108,
-    "timeWeek": 4514,
-    "timeMonth": 4084,
-    "timeYear": 3055,
+    "time": 2935,
+    "timeDay": 1725,
+    "timeWeek": 4079,
+    "timeMonth": 4058,
+    "timeYear": 3053,
     "dailyMinutesDown": {
       "2026-06-23": 44,
       "2026-06-24": 34,
@@ -75,7 +75,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/genlex.app.ico",
     "slug": "gen-lex",
     "status": "down",
-    "uptime": "43.06%",
+    "uptime": "43.04%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -86,7 +86,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 289,
+      "2026-12-20": 278,
+      "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -449,8 +450,7 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
-      "2025-12-20": 1440
+      "2025-12-21": 1440
     }
   },
   {
@@ -459,16 +459,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/lofty.tools.ico",
     "slug": "lofty-tools",
     "status": "up",
-    "uptime": "94.29%",
+    "uptime": "94.30%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "74.42%",
-    "time": 414,
-    "timeDay": 844,
-    "timeWeek": 910,
-    "timeMonth": 603,
-    "timeYear": 451,
+    "time": 413,
+    "timeDay": 88,
+    "timeWeek": 470,
+    "timeMonth": 588,
+    "timeYear": 449,
     "dailyMinutesDown": {
       "2026-08-23": 426,
       "2026-08-22": 1440,
@@ -579,7 +579,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "spookfish-server",
     "status": "down",
-    "uptime": "15.59%",
+    "uptime": "15.58%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -590,7 +590,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 289,
+      "2026-12-20": 278,
+      "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -953,8 +954,7 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
-      "2025-12-20": 1440
+      "2025-12-21": 1440
     }
   }
 ]
